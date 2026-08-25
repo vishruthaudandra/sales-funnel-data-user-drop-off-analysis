@@ -1,0 +1,5 @@
+stage,users,conversion_from_previous_pct,drop_off_from_previous_pct,conversion_from_home_pct
+Home,90400,100.0,0.0,100.0
+Search,45200,50.0,50.0,50.0
+Payment,6030,13.34070796460177,86.65929203539822,6.670353982300885
+Confirmation,452,7.495854063018242,92.50414593698176,0.5
